@@ -1,0 +1,9 @@
+import "./sideBar.js";
+import "./navSticky.js";
+import "./videoReel.js";
+import "./consultation.js";
+import "./register.js";
+import "./benefitTab.js";
+import "./tutorSlider.js";
+import "./testimonialsSLider.js";
+import "./filterTab.js";

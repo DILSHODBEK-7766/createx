@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="./src/output.css">
     
     <!-- FONTAWESOME!!! -->
-    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.2/css/all.css">
+    <script src="https://kit.fontawesome.com/00796451d6.js" crossorigin="anonymous"></script>
 </head>
 <body>
     
@@ -21,49 +21,43 @@
 
             <!-- NAV START!!! -->
             
-            <nav class="flex items-center justify-between py-7 max-[450px]:flex-col max-[450px]:gap-5">
+            <nav id="stickBar" class="flex items-center justify-between py-7 max-[450px]:flex-col max-[450px]:gap-5">
 
-                <div class="flex items-center gap-4 max-[450px]:gap-2 max-[450px]:w-full max-[450px]:justify-between">
+                <div class="flex items-center gap-4 max-[1100px]:fixed max-[1100px]:top-5 max-[1100px]:left-5 max-[1100px]:z-20">
 
-                    <i class="fa-regular fa-bars text-xl !hidden max-[700px]:!block max-[450px]:!hidden"></i>
+                    <i id="barBtn" class="fa-solid fa-bars text-xl !hidden max-[1100px]:!block"></i>
 
                     <a href="./index.html"><img src="./imgs/logo.png" alt="logo"></a>
 
-                    <i class="fa-regular fa-bars text-xl !hidden max-[450px]:!block"></i>
-
                 </div>
 
-                <div class="flex items-center gap-4 max-[1000px]:flex-col max-[700px]:hidden">
+                <div id="barMenu" class="flex items-center gap-4 max-[1100px]:fixed max-[1100px]:top-0 max-[1100px]:left-0 max-[1100px]:z-10 max-[1100px]:bg-white max-[1100px]:w-1/2 max-[1100px]:h-full max-[1100px]:border-r-2 max-[1100px]:border-r-black/20 max-[1100px]:flex-col max-[1100px]:gap-8 max-[1100px]:pt-30 max-[1100px]:-translate-x-full max-[600px]:gap-10 max-[500px]:w-2/3 transition-transform duration-500 ease-in-out">
 
-                    <ul class="flex items-center gap-4 max-[1100px]:gap-0 max-[1000px]:gap-3">
+                    <ul class="flex items-center gap-4 max-[1000px]:gap-3 max-[1100px]:flex-col max-[1100px]:gap-7">
 
-                        <li class="relative hover group flex items-center justify-center hover:bg-[#F75E05] rounded-sm w-20 h-9 transition duration-200 ease-in-out max-[1000px]:grid-cols-3"><a href="./index.html" class="text-gray-800 lato-700 group-hover:text-white hover transition duration-200 ease-in-out">About Us</a></li>
+                        <li class="relative hover group flex items-center justify-center hover:bg-[#F75E05] rounded-sm w-20 h-9 transition duration-200 ease-in-out max-[1000px]:grid-cols-3"><a href="./index.html" class="text-gray-800 lato-700 group-hover:text-white transition duration-200 ease-in-out">About Us</a></li>
                         
-                        <li class="relative hover group flex items-center justify-center hover:bg-[#F75E05] rounded-sm w-20 h-9 transition duration-200 ease-in-out max-[1000px]:grid-cols-3"><a href="./courses.html" class="text-gray-800 lato-700 group-hover:text-white transition duration-200 ease-in-out active">Courses</a></li>
+                        <li class="relative active group flex items-center justify-center hover:bg-[#F75E05] rounded-sm w-20 h-9 transition duration-200 ease-in-out max-[1000px]:grid-cols-3"><a href="./courses.html" class="text-gray-800 lato-700 group-hover:text-white transition duration-200 ease-in-out hover active">Courses</a></li>
+
+                        <li class="relative hover group flex items-center justify-center hover:bg-[#F75E05] rounded-sm w-20 h-9 transition duration-200 ease-in-out"><a href="#" class="text-gray-800 lato-700 group-hover:text-white transition duration-200 ease-in-out hover">Events</a></li>
+                        
+                        <li class="relative hover group flex items-center justify-center hover:bg-[#F75E05] rounded-sm w-20 h-9 transition duration-200 ease-in-out"><a href="#" class="text-gray-800 lato-700 group-hover:text-white transition duration-200 ease-in-out hover">Blog</a></li>
+                        
+                        <li class="relative hover group flex items-center justify-center hover:bg-[#F75E05] rounded-sm w-20 h-9 transition duration-200 ease-in-out"><a href="#" class="text-gray-800 lato-700 group-hover:text-white transition duration-200 ease-in-out hover">Contacts</a></li>
 
                     </ul>
 
-                    <ul class="flex items-center gap-4 max-[1100px]:gap-0">
+                    <div class="flex items-center gap-2 max-[850px]:flex-col max-[850px]:gap-4">
 
-                        <li class="relative hover group flex items-center justify-center hover:bg-[#F75E05] rounded-sm w-20 h-9 transition duration-200 ease-in-out"><a href="#" class="text-gray-800 lato-700 group-hover:text-white transition duration-200 ease-in-out">Events</a></li>
-                        
-                        <li class="relative hover group flex items-center justify-center hover:bg-[#F75E05] rounded-sm w-20 h-9 transition duration-200 ease-in-out"><a href="#" class="text-gray-800 lato-700 group-hover:text-white transition duration-200 ease-in-out">Blog</a></li>
-                        
-                        <li class="relative hover group flex items-center justify-center hover:bg-[#F75E05] rounded-sm w-20 h-9 transition duration-200 ease-in-out"><a href="#" class="text-gray-800 lato-700 group-hover:text-white transition duration-200 ease-in-out">Contacts</a></li>
+                        <button type="submit" id="openConsultation" class="lato-700 w-50 h-12 rounded-sm bg-[#F75E05] border-2 border-[#FF3F3A] text-white hover:bg-transparent hover:text-[#F75E05] transition duration-200 ease-in-out max-[600px]:text-sm max-[600px]:w-40 max-[600px]:h-12">Get consultation</button>
 
-                    </ul>
+                        <div id="openReg" class="flex items-center justify-center gap-3 w-50 h-12 rounded-sm bg-[#F75E05] border-2 border-[#FF3F3A] hover:bg-transparent group relative transition duration-200 ease-in-out max-[600px]:text-sm max-[600px]:w-40 max-[600px]:h-12">
 
-                </div>
+                            <i class="fa-regular fa-user group-hover:text-[#F75E05] lato-700 text-white absolute left-[8%] transition duration-200 ease-in-out"></i>
 
-                <div class="flex items-center gap-2 max-[850px]:flex-col max-[850px]:justify-center max-[700px]:flex-row max-[620px]:flex-col max-[450px]:pt-10 max-[450px]:">
+                            <button type="submit" class="group-hover:text-[#F75E05] lato-700 text-white w-full h-full transition duration-200 ease-in-out">Log in / Register</button>  
 
-                    <button type="submit" class="lato-700 w-50 h-12 rounded-sm bg-[#F75E05] border-2 border-[#FF3F3A] text-white hover:bg-transparent hover:text-[#F75E05] transition duration-200 ease-in-out max-[450px]:w-34 max-[450px]:h-10 max-[450px]:text-sm">Get consultation</button>
-
-                    <div class="flex items-center justify-center gap-3 w-50 h-12 rounded-sm bg-[#F75E05] border-2 border-[#FF3F3A] hover:bg-transparent group relative transition duration-200 ease-in-out">
-
-                        <i class="fa-regular fa-user group-hover:text-[#F75E05] lato-700 text-white absolute left-[8%] transition duration-200 ease-in-out max-[450px]:text-sm max-[450px]:opacity-0"></i>
-
-                        <button type="submit" class="group-hover:text-[#F75E05] lato-700 text-white w-full h-full transition duration-200 ease-in-out max-[450px]:w-42 max-[450px]:h-10 max-[450px]:text-sm">Log in / Register</button>  
+                        </div>
 
                     </div>
 
@@ -85,7 +79,7 @@
 
     <main>
 
-        <!-- SECTION SUBSCRIBE START!!! -->
+        <!-- SECTION COURSE START!!! -->
 
         <section class="mb-10">
 
@@ -100,13 +94,15 @@
                 </div>
 
                 
+                <!-- COURSES BUTTONS!!! -->
+
                 <div class="flex items-center justify-between max-[1120px]:flex-col-reverse max-[1120px]:gap-5 max-[1120px]:mt-10 mt-15">
 
                     <div class="flex items-center gap-1 max-[900px]:flex-col max-[900px]:gap-5">
 
                         <div class="max-[500px]:flex max-[500px]:flex-col max-[500px]:items-center max-[500px]:justify-center gap-5">
 
-                            <button type="button" class="lato-700 text-[#9A9CA5]  border border-transparent hover:border-[#FF3F3A] px-6 py-2 rounded-sm hover:text-[#FF3F3A] transition duration-300 ease-in-out max-[400px]:w-full">
+                            <button type="button" data-filter="all" class="filterBtn courseActive lato-700 text-[#9A9CA5]  border border-transparent px-6 py-2 rounded-sm transition duration-300 ease-in-out max-[400px]:w-full">
                             
                                 All
 
@@ -114,7 +110,7 @@
 
                             </button>
 
-                            <button type="button" class="lato-700 text-[#9A9CA5]  border border-transparent hover:border-[#FF3F3A] px-6 py-2 rounded-sm hover:text-[#FF3F3A] transition duration-300 ease-in-out max-[400px]:w-full">
+                            <button type="button" data-filter="marketing" class="filterBtn coursePassive lato-700 text-[#9A9CA5]  border border-transparent px-6 py-2 rounded-sm transition duration-300 ease-in-out max-[400px]:w-full">
                                 
                                 Marketing
 
@@ -122,7 +118,7 @@
 
                             </button>
 
-                            <button type="button" class="lato-700 text-[#9A9CA5]  border border-transparent hover:border-[#FF3F3A] px-6 py-2 rounded-sm hover:text-[#FF3F3A] transition duration-300 ease-in-out max-[400px]:w-full">
+                            <button type="button" data-filter="management" class="filterBtn coursePassive lato-700 text-[#9A9CA5]  border border-transparent px-6 py-2 rounded-sm transition duration-300 ease-in-out max-[400px]:w-full">
                                 
                                 Management
 
@@ -134,7 +130,7 @@
 
                         <div class="max-[500px]:flex max-[500px]:flex-col max-[500px]:items-center max-[500px]:justify-center gap-5">
 
-                            <button type="button" class="lato-700 text-[#9A9CA5]  border border-transparent hover:border-[#FF3F3A] px-6 py-2 rounded-sm hover:text-[#FF3F3A] transition duration-300 ease-in-out max-[400px]:w-full">
+                            <button type="button" data-filter="hr" class="filterBtn coursePassive lato-700 text-[#9A9CA5]  border border-transparent px-6 py-2 rounded-sm transition duration-300 ease-in-out max-[400px]:w-full">
                             
                                 HR & Recruting
 
@@ -142,7 +138,7 @@
 
                             </button>
 
-                            <button type="button" class="lato-700 text-[#9A9CA5]  border border-transparent hover:border-[#FF3F3A] px-6 py-2 rounded-sm hover:text-[#FF3F3A] transition duration-300 ease-in-out max-[400px]:w-full">
+                            <button type="button" data-filter="design" class="filterBtn coursePassive lato-700 text-[#9A9CA5]  border border-transparent px-6 py-2 rounded-sm transition duration-300 ease-in-out max-[400px]:w-full">
                                 
                                 Design
 
@@ -150,7 +146,7 @@
 
                             </button>
 
-                            <button type="button" class="lato-700 text-[#9A9CA5]  border border-transparent hover:border-[#FF3F3A] px-6 py-2 rounded-sm hover:text-[#FF3F3A] transition duration-300 ease-in-out max-[400px]:w-full">
+                            <button type="button" data-filter="development" class="filterBtn coursePassive lato-700 text-[#9A9CA5]  border border-transparent px-6 py-2 rounded-sm transition duration-300 ease-in-out max-[400px]:w-full">
                                 
                                 Development
 
@@ -166,15 +162,189 @@
 
                         <input type="text" placeholder="Search course..." class="outline-0 border border-[#D7DADD] rounded-sm w-60 h-11 pl-3 pr-10 text-sm text-[#9A9CA5] lato-400">
 
-                        <button type="submit" class="text-sm relative -left-8 text-[#D7DADD]"><span class="hidden">.</span> <i class="fa-regular fa-search"></i> </button>
+                        <button type="submit" class="text-sm relative -left-8 text-[#D7DADD]"><span class="hidden">.</span> <i class="fa-solid fa-search"></i> </button>
 
                     </form>
 
                 </div>
 
+                <!-- COURSES BUTTONS!!! -->
+                <!-- ============================== -->
+
+                
+                <!-- COURSES IMAGES!!! -->
+
                 <div class="mt-15 grid grid-cols-[repeat(auto-fit,minmax(330px,1fr))] gap-7 max-[380px]:grid-cols-[repeat(auto-fit,minmax(280px,1fr))]">
 
-                    <div class="bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
+                    <div data-category="marketing" class="courseCard bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
+
+                        <img src="./imgs/marketingJerome.png" alt="manager" class="max-[1090px]:w-full">
+
+                        <div class="p-6">
+
+                            <span class="bg-[#03CEA4] rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">Marketing</span>
+
+                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">The Ultimate Google Ads Training Course</h2>
+
+                            <div class="flex items-center gap-2 max-[550px]:pb-5">
+
+                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$100</h4>
+
+                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
+
+                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Jerome Bell</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div data-category="management" class="courseCard bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
+
+                        <img src="./imgs/marvinMc.png" alt="manager" class="max-[1090px]:w-full">
+
+                        <div class="p-6">
+
+                            <span class="bg-[#5A87FC] rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">Management</span>
+
+                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Prduct Management Fundamentals</h2>
+
+                            <div class="flex items-center gap-2 max-[550px]:pb-5">
+
+                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$480</h4>
+
+                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
+
+                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Marvin McKinney</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div data-category="hr" class="courseCard bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
+
+                        <img src="./imgs/leslieAlex.png" alt="manager" class="max-[1090px]:w-full">
+
+                        <div class="p-6">
+
+                            <span class="bg-amber-600 rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">HR & Recruting</span>
+
+                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">HR  Management and Analytics</h2>
+
+                            <div class="flex items-center gap-2 max-[550px]:pb-5">
+
+                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$100</h4>
+
+                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
+
+                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Leslie Alexander Li</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div data-category="marketing" class="courseCard bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
+
+                        <img src="./imgs/kristonwatson.png" alt="manager" class="max-[1090px]:w-full">
+
+                        <div class="p-6">
+
+                            <span class="bg-[#03CEA4] rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">Marketing</span>
+
+                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Brand Management & PR Communications</h2>
+
+                            <div class="flex items-center gap-2 max-[550px]:pb-5">
+
+                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$530</h4>
+
+                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
+
+                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Kristin Watson</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div data-category="design" class="courseCard bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
+
+                        <img src="./imgs/designGuyHawkins.png" alt="manager" class="max-[1090px]:w-full">
+
+                        <div class="p-6">
+
+                            <span class="bg-[#F52F6E] rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">Design</span>
+
+                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Graphic Design Basic</h2>
+
+                            <div class="flex items-center gap-2 max-[550px]:pb-5">
+
+                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$500</h4>
+
+                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
+
+                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">Graphic Design Basic</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div data-category="management" class="courseCard bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
+
+                        <img src="./imgs/dianaRusel.png" alt="manager" class="max-[1090px]:w-full">
+
+                        <div class="p-6">
+
+                            <span class="bg-[#5A87FC] rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">Management</span>
+
+                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Business Development Management</h2>
+
+                            <div class="flex items-center gap-2 max-[550px]:pb-5">
+
+                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$400</h4>
+
+                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
+
+                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Dianne Russell</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div data-category="development" class="courseCard bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
+
+                        <img src="./imgs/development.png" alt="manager" class="max-[1090px]:w-full">
+
+                        <div class="p-6">
+
+                            <span class="bg-[#7772F1] rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">Development</span>
+
+                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Highload Software Architecture</h2>
+
+                            <div class="flex items-center gap-2 max-[550px]:pb-5">
+
+                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$600</h4>
+
+                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
+
+                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Brooklyn Simmons</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div data-category="hr" class="courseCard bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
 
                         <img src="./imgs/hr__girl.jpg" alt="manager" class="max-[1090px]:w-full">
 
@@ -198,191 +368,23 @@
 
                     </div>
 
-                    <div class="bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
+                    <div data-category="design" class="courseCard bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
 
-                        <img src="./imgs/hr__girl.jpg" alt="manager" class="max-[1090px]:w-full">
-
-                        <div class="p-6">
-
-                            <span class="bg-amber-600 rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">HR & Recruting</span>
-
-                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Human Resources – Selection and <br>Recruitment</h2>
-
-                            <div class="flex items-center gap-2 max-[550px]:pb-5">
-
-                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$150</h4>
-
-                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
-
-                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Kathryn Murphy</p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
-
-                        <img src="./imgs/hr__girl.jpg" alt="manager" class="max-[1090px]:w-full">
+                        <img src="./imgs/designCodyFisher.png" alt="manager" class="max-[1090px]:w-full">
 
                         <div class="p-6">
 
-                            <span class="bg-amber-600 rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">HR & Recruting</span>
+                            <span class="bg-[#F52F6E] rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">Design</span>
 
-                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Human Resources – Selection and <br>Recruitment</h2>
-
-                            <div class="flex items-center gap-2 max-[550px]:pb-5">
-
-                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$150</h4>
-
-                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
-
-                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Kathryn Murphy</p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
-
-                        <img src="./imgs/hr__girl.jpg" alt="manager" class="max-[1090px]:w-full">
-
-                        <div class="p-6">
-
-                            <span class="bg-amber-600 rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">HR & Recruting</span>
-
-                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Human Resources – Selection and <br>Recruitment</h2>
+                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">User Experience. Human-centered Design</h2>
 
                             <div class="flex items-center gap-2 max-[550px]:pb-5">
 
-                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$150</h4>
+                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$240</h4>
 
                                 <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
 
-                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Kathryn Murphy</p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
-
-                        <img src="./imgs/hr__girl.jpg" alt="manager" class="max-[1090px]:w-full">
-
-                        <div class="p-6">
-
-                            <span class="bg-amber-600 rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">HR & Recruting</span>
-
-                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Human Resources – Selection and <br>Recruitment</h2>
-
-                            <div class="flex items-center gap-2 max-[550px]:pb-5">
-
-                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$150</h4>
-
-                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
-
-                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Kathryn Murphy</p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
-
-                        <img src="./imgs/hr__girl.jpg" alt="manager" class="max-[1090px]:w-full">
-
-                        <div class="p-6">
-
-                            <span class="bg-amber-600 rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">HR & Recruting</span>
-
-                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Human Resources – Selection and <br>Recruitment</h2>
-
-                            <div class="flex items-center gap-2 max-[550px]:pb-5">
-
-                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$150</h4>
-
-                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
-
-                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Kathryn Murphy</p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
-
-                        <img src="./imgs/hr__girl.jpg" alt="manager" class="max-[1090px]:w-full">
-
-                        <div class="p-6">
-
-                            <span class="bg-amber-600 rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">HR & Recruting</span>
-
-                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Human Resources – Selection and <br>Recruitment</h2>
-
-                            <div class="flex items-center gap-2 max-[550px]:pb-5">
-
-                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$150</h4>
-
-                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
-
-                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Kathryn Murphy</p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
-
-                        <img src="./imgs/hr__girl.jpg" alt="manager" class="max-[1090px]:w-full">
-
-                        <div class="p-6">
-
-                            <span class="bg-amber-600 rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">HR & Recruting</span>
-
-                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Human Resources – Selection and <br>Recruitment</h2>
-
-                            <div class="flex items-center gap-2 max-[550px]:pb-5">
-
-                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$150</h4>
-
-                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
-
-                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Kathryn Murphy</p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="bg-white border border-[#E5E8ED] rounded-sm shadow-[0px_4px_4px_4px_#1E212C0D] max-[727px]:w-[400px] max-[727px]:mx-auto max-[600px]:gap-5 max-[550px]:flex-col max-[550px]:text-center max-[450px]:w-full">
-
-                        <img src="./imgs/hr__girl.jpg" alt="manager" class="max-[1090px]:w-full">
-
-                        <div class="p-6">
-
-                            <span class="bg-amber-600 rounded-sm py-1 px-3 lato-400 text-white text-sm max-[550px]:text-[12px] max-[375px]:px-4">HR & Recruting</span>
-
-                            <h2 class="lato-700 text-gray-900 text-xl my-5 max-[550px]:text-lg max-[550px]:leading-6 max-[550px]:my-4 max-[375px]:text-base">Human Resources – Selection and <br>Recruitment</h2>
-
-                            <div class="flex items-center gap-2 max-[550px]:pb-5">
-
-                                <h4 class="lato-700 text-[#FF4242] text-lg max-[550px]:text-base">$150</h4>
-
-                                <div class="bg-[#787A80] w-[1.5px] h-5 max-[550px]:h-4"></div>
-
-                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Kathryn Murphy</p>
+                                <p class="lato-400 text-[#787A80] text-lg max-[550px]:text-base">by Cody Fisher</p>
 
                             </div>
 
@@ -392,26 +394,258 @@
 
                 </div>
 
-                <div class="flex items-center justify-center mt-10">
+                <!-- COURSES IMAGES!!! -->
+                <!-- =============================== -->
 
-                    <button type="button" class="lato-700 text-[#424551] flex items-center gap-3"> <span class="text-2xl"><i class="fa-regular fa-arrows-rotate"></i></span> Load more </button>
+
+                <!-- LOAD BUTTON!!! -->
+
+                <div class="loadBtn flex items-center justify-center my-20">
+
+                    <button type="button" class="lato-700 text-[#424551] flex items-center gap-3"> <span class="text-2xl"><i class="fa-solid fa-arrows-rotate"></i></span> Load more </button>
 
                 </div>
+
+                <!-- LOAD BUTTON!!! -->
+                <!-- ========================= -->
 
             </div>
 
         </section>
 
-        <!-- SECTION SUBSCRIBE END!!! -->
+        <!-- SECTION COURSE END!!! -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
         <!-- SECTION TUTORS START!!! -->
 
-        <section class="relative">
-
-            <img src="./imgs/tutors_bg.png" alt="background" class="absolute inset-0 -z-10 w-full h-full object-cover">
+        <section class="relative -mt-20">
 
             <div class="max-w-[1100px] mx-auto max-[1120px]:px-5">
+
+                <!-- TUTOR SLIDER START!!! -->
+                <div class="flex items-end justify-between pt-15 max-[500px]:flex-col max-[500px]:items-center max-[500px]:text-center max-[500px]:gap-5 max-[400px]:gap-2">
+
+                    <div>
+
+                        <h5 class="lato-700 text-gray-900 uppercase max-[800px]:text-sm max-[400px]:text-[12px]">Best tutors are all here</h5>
+
+                        <h2 class="lato-900 text-gray-900 text-5xl pt-3 max-[800px]:text-[44px] max-[400px]:text-4xl max-[400px]:pt-0">Meet our team</h2>
+
+                    </div>
+
+                    <div class="flex items-center gap-2 max-[400px]:gap-1">
+                        
+                        <span id="prevBtn" class="cursor-pointer hover:bg-[#FF3F3A] hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition duration-300 ease-in-out">
+                            <i class="fa-solid fa-arrow-left pointer-events-none"></i>
+                        </span>
+
+                        <span id="nextBtn" class="cursor-pointer hover:bg-[#FF3F3A] hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition duration-300 ease-in-out">
+                            <i class="fa-solid fa-arrow-right pointer-events-none"></i>
+                        </span>
+
+                    </div>
+                    
+                </div>
+
+                <!-- TUTOR SLIDER IMAGES!!! -->
+                <div class="w-full overflow-x-hidden relative pt-15 pb-20">
+                    
+                    <div id="tutorParent" class="flex transition-transform duration-500 ease-in-out gap-7">
+
+                        <!-- CARD111 START!!! -->
+
+                        <div class="tutorChild shrink-0 w-[260px] mx-auto min-[1100px]:w-[254px] text-center max-[320px]:w-[240px]">
+
+                            <div class="bg-amber-300 rounded-sm relative group hover:scale-[1.02] hover:-translate-y-1 transition-all duration-300 ease-in-out">
+
+                                <img src="./imgs/tutor__img.png" alt="Tutors" class="w-full">
+
+                                <div class="bg-[linear-gradient(180deg,rgba(30,33,44,0)_43.9%,rgba(30,33,44,0.03)_55.21%,rgba(30,33,44,0.33)_68.73%,rgba(30,33,44,0.56)_76.17%,rgba(30,33,44,0.768225)_83.75%,rgba(30,33,44,0.92)_91.49%,#1E212C_100%)] h-[80%] w-full absolute bottom-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-in-out"></div>
+
+                            </div>
+                            
+                            <h2 class="lato-700 gray-800 text-xl pt-3">Kristin Watson</h2>
+
+                            <p class="lato-400 text-gray-700 text-sm">
+                                Marketer, Curator of Marketing Course
+                            </p>
+
+                        </div>
+
+                        <!-- CARD111 END!!! -->
+                        <!-- ====================== -->
+
+                        <!-- CARD222 START!!! -->
+                        <div class="tutorChild shrink-0 w-[260px] mx-auto min-[1100px]:w-[254px] text-center max-[320px]:w-[240px]">
+
+                            <div class="bg-amber-300 rounded-sm relative group hover:scale-[1.02] hover:-translate-y-1 transition-all duration-300 ease-in-out">
+                                
+                                <img src="./imgs/tutor__img.png" alt="Tutors" class="w-full">
+
+                                <div class="bg-[linear-gradient(180deg,rgba(30,33,44,0)_43.9%,rgba(30,33,44,0.03)_55.21%,rgba(30,33,44,0.33)_68.73%,rgba(30,33,44,0.56)_76.17%,rgba(30,33,44,0.768225)_83.75%,rgba(30,33,44,0.92)_91.49%,#1E212C_100%)] h-[80%] w-full absolute bottom-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-in-out"></div>
+
+                            </div>
+                            
+                            <h2 class="lato-700 gray-800 text-xl pt-3">Kristin Watson</h2>
+
+                            <p class="lato-400 text-gray-700 text-sm">
+                                Marketer, Curator of Marketing Course
+                            </p>
+
+                        </div>
+                        <!-- CARD222 END!!! -->
+                        <!-- ======================== -->
+
+                        <!-- CARD333 START!!! -->
+                        <div class="tutorChild shrink-0 w-[260px] mx-auto min-[1100px]:w-[254px] text-center max-[320px]:w-[240px]">
+
+                            <div class="bg-amber-300 rounded-sm relative group hover:scale-[1.02] hover:-translate-y-1 transition-all duration-300 ease-in-out">
+                                
+                                <img src="./imgs/tutor__img.png" alt="Tutors" class="w-full">
+
+                                <div class="bg-[linear-gradient(180deg,rgba(30,33,44,0)_43.9%,rgba(30,33,44,0.03)_55.21%,rgba(30,33,44,0.33)_68.73%,rgba(30,33,44,0.56)_76.17%,rgba(30,33,44,0.768225)_83.75%,rgba(30,33,44,0.92)_91.49%,#1E212C_100%)] h-[80%] w-full absolute bottom-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-in-out"></div>
+
+                            </div>
+                            
+                            <h2 class="lato-700 gray-800 text-xl pt-3">Kristin Watson</h2>
+
+                            <p class="lato-400 text-gray-700 text-sm">
+                                Marketer, Curator of Marketing Course
+                            </p>
+
+                        </div>
+                        <!-- CARD333 END!!! -->
+                        <!-- ======================== -->
+
+                        <!-- CARD444 START!!! -->
+                        <div class="tutorChild shrink-0 w-[260px] mx-auto min-[1100px]:w-[254px] text-center max-[320px]:w-[240px]">
+
+                            <div class="bg-amber-300 rounded-sm relative group hover:scale-[1.02] hover:-translate-y-1 transition-all duration-300 ease-in-out">
+                                
+                                <img src="./imgs/tutor__img.png" alt="Tutors" class="w-full">
+
+                                <div class="bg-[linear-gradient(180deg,rgba(30,33,44,0)_43.9%,rgba(30,33,44,0.03)_55.21%,rgba(30,33,44,0.33)_68.73%,rgba(30,33,44,0.56)_76.17%,rgba(30,33,44,0.768225)_83.75%,rgba(30,33,44,0.92)_91.49%,#1E212C_100%)] h-[80%] w-full absolute bottom-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-in-out"></div>
+
+                            </div>
+                            
+                            <h2 class="lato-700 gray-800 text-xl pt-3">Kristin Watson</h2>
+
+                            <p class="lato-400 text-gray-700 text-sm">
+                                Marketer, Curator of Marketing Course
+                            </p>
+
+                        </div>
+                        <!-- CARD444 END!!! -->
+                        <!-- =========================== -->
+
+                        <!-- CARD555 START!!! -->
+                        <div class="tutorChild shrink-0 w-[260px] mx-auto min-[1100px]:w-[254px] text-center max-[320px]:w-[240px]">
+
+                            <div class="bg-amber-300 rounded-sm relative group hover:scale-[1.02] hover:-translate-y-1 transition-all duration-300 ease-in-out">
+                                
+                                <img src="./imgs/tutor__img.png" alt="Tutors" class="w-full">
+
+                                <div class="bg-[linear-gradient(180deg,rgba(30,33,44,0)_43.9%,rgba(30,33,44,0.03)_55.21%,rgba(30,33,44,0.33)_68.73%,rgba(30,33,44,0.56)_76.17%,rgba(30,33,44,0.768225)_83.75%,rgba(30,33,44,0.92)_91.49%,#1E212C_100%)] h-[80%] w-full absolute bottom-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-in-out"></div>
+
+                            </div>
+                            
+                            <h2 class="lato-700 gray-800 text-xl pt-3">Kristin Watson</h2>
+
+                            <p class="lato-400 text-gray-700 text-sm">
+                                Marketer, Curator of Marketing Course
+                            </p>
+
+                        </div>
+                        <!-- CARD555 END!!! -->
+                        <!-- ============================== -->
+
+                        <!-- CARD666 START!!! -->
+                        <div class="tutorChild shrink-0 w-[260px] mx-auto min-[1100px]:w-[254px] text-center max-[320px]:w-[240px]">
+
+                            <div class="bg-amber-300 rounded-sm relative group hover:scale-[1.02] hover:-translate-y-1 transition-all duration-300 ease-in-out">
+                                
+                                <img src="./imgs/tutor__img.png" alt="Tutors" class="w-full">
+
+                                <div class="bg-[linear-gradient(180deg,rgba(30,33,44,0)_43.9%,rgba(30,33,44,0.03)_55.21%,rgba(30,33,44,0.33)_68.73%,rgba(30,33,44,0.56)_76.17%,rgba(30,33,44,0.768225)_83.75%,rgba(30,33,44,0.92)_91.49%,#1E212C_100%)] h-[80%] w-full absolute bottom-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-in-out"></div>
+
+                            </div>
+                            
+                            <h2 class="lato-700 gray-800 text-xl pt-3">Kristin Watson</h2>
+
+                            <p class="lato-400 text-gray-700 text-sm">
+                                Marketer, Curator of Marketing Course
+                            </p>
+
+                        </div>
+                        <!-- CARD666 END!!! -->
+                        <!-- =========================== -->
+
+                        <!-- CARD777 START!!! -->
+                        <div class="tutorChild shrink-0 w-[260px] mx-auto min-[1100px]:w-[254px] text-center max-[320px]:w-[240px]">
+
+                            <div class="bg-amber-300 rounded-sm relative group hover:scale-[1.02] hover:-translate-y-1 transition-all duration-300 ease-in-out">
+                                
+                                <img src="./imgs/tutor__img.png" alt="Tutors" class="w-full">
+
+                                <div class="bg-[linear-gradient(180deg,rgba(30,33,44,0)_43.9%,rgba(30,33,44,0.03)_55.21%,rgba(30,33,44,0.33)_68.73%,rgba(30,33,44,0.56)_76.17%,rgba(30,33,44,0.768225)_83.75%,rgba(30,33,44,0.92)_91.49%,#1E212C_100%)] h-[80%] w-full absolute bottom-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-in-out"></div>
+
+                            </div>
+                            
+                            <h2 class="lato-700 gray-800 text-xl pt-3">Kristin Watson</h2>
+
+                            <p class="lato-400 text-gray-700 text-sm">
+                                Marketer, Curator of Marketing Course
+                            </p>
+
+                        </div>
+                        <!-- CARD777 END!!! -->
+                        <!-- ========================== -->
+
+                        <!-- CARD888 START!!! -->
+                        <div class="tutorChild shrink-0 w-[260px] mx-auto min-[1100px]:w-[254px] text-center max-[320px]:w-[240px]">
+
+                            <div class="bg-amber-300 rounded-sm relative group hover:scale-[1.02] hover:-translate-y-1 transition-all duration-300 ease-in-out">
+                                
+                                <img src="./imgs/tutor__img.png" alt="Tutors" class="w-full">
+
+                                <div class="bg-[linear-gradient(180deg,rgba(30,33,44,0)_43.9%,rgba(30,33,44,0.03)_55.21%,rgba(30,33,44,0.33)_68.73%,rgba(30,33,44,0.56)_76.17%,rgba(30,33,44,0.768225)_83.75%,rgba(30,33,44,0.92)_91.49%,#1E212C_100%)] h-[80%] w-full absolute bottom-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-in-out"></div>
+
+                            </div>
+                            
+                            <h2 class="lato-700 gray-800 text-xl pt-3">Kristin Watson</h2>
+
+                            <p class="lato-400 text-gray-700 text-sm">
+                                Marketer, Curator of Marketing Course
+                            </p>
+
+                        </div>
+                        <!-- CARD888 END!!! -->
+                        <!-- =========================== -->
+
+                    </div>
+
+                </div>
+                <!-- TUTOR SLIDER IMAGES!!! -->
+                <!-- ================================== -->
+
+
+                <!-- TESTIMONIALS SLIDER START!!! -->
 
                 <div class="text-center py-20">
 
@@ -421,20 +655,22 @@
 
                 </div>
 
+                <!-- TESTIMONIALS SLIDER BLOCK!!! -->
+
                 <div class="flex items-center justify-between gap-15 pb-10 max-[1000px]:gap-5 max-[1000px]:-mt-15 max-[600px]:gap-2">
 
-                    <span class="hover:bg-[#FF3F3A] hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition duration-300 ease-in-out shrink-0 max-[600px]:text-sm">
-                        <i class="fa-regular fa-arrow-left"></i>
+                    <span id="prevArrow" class="hover:bg-[#FF3F3A] hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition duration-300 ease-in-out shrink-0 max-[600px]:text-sm">
+                        <i class="fa-solid fa-arrow-left"></i>
                     </span>
 
 
-                    <div class="bg-white rounded-md px-20 py-15 max-[1000px]:px-5 max-[1000px]:flex max-[1000px]:flex-col max-[1000px]:items-center max-[800px]:py-2 max-[600px]:px-2">
+                    <div id="studentBlock" class="duration ease-in-out bg-white rounded-md px-20 py-15 max-[1000px]:px-5 max-[1000px]:flex max-[1000px]:flex-col max-[1000px]:items-center max-[800px]:py-2 max-[600px]:px-2">
 
                         <div class="flex items-start gap-7 max-[800px]:text-center">
 
                             <img src="./imgs/braces.png" alt="braces" class="max-[800px]:hidden">
 
-                            <p class="lato-400 text-lg w-full max-[800px]:text-base max-[600px]:text-sm max-[500px]:text-[12px]">
+                            <p id="studentOpinion" class="transition duration-300 ease-in-out lato-400 text-lg w-full max-[800px]:text-base max-[600px]:text-sm max-[500px]:text-[12px]">
                                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Justo, amet lectus quam viverra mus lobortis fermentum amet, eu. Pulvinar eu sed purus facilisi. Vitae id turpis tempus ornare turpis quis non. Congue tortor in euismod vulputate etiam eros. Pulvinar neque pharetra arcu diam maecenas diam integer in.
                             </p>
 
@@ -442,13 +678,13 @@
 
                         <div class="flex items-center gap-5 ml-12 pt-5 max-[1000px]:ml-0 max-[600px]:gap-2 max-[600px]:pt-2">
 
-                            <img src="./imgs/elanora.jpg" alt="elanora" class="rounded-full max-[600px]:w-12">
+                            <img id="studentImg" src="./imgs/elanora.jpg" alt="elanora" class="transition duration-300 ease-in-out rounded-full max-[600px]:w-12">
 
                             <div>
 
-                                <h6 class="lato-700 text-gray-900 max-[600px]:text-[12px]">Eleanor Pena</h6>
+                                <h6 id="studentName" class="transition duration-300 ease-in-out lato-700 text-gray-900 max-[600px]:text-[12px]">Eleanor Pena</h6>
 
-                                <p class="lato-400 text-gray-700 text-sm pt-1 max-[600px]:text-[10px]">Position, Course</p>
+                                <p id="studentPosition" class="transition duration-300 ease-in-out lato-400 text-gray-700 text-sm pt-1 max-[600px]:text-[10px]">Position, Course</p>
 
                             </div>
 
@@ -457,25 +693,31 @@
                     </div>
 
 
-                    <span class="hover:bg-[#FF3F3A] hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition duration-300 ease-in-out shrink-0 max-[600px]:text-sm">
-                        <i class="fa-regular fa-arrow-right"></i>
+                    <span id="nextArrow" class="hover:bg-[#FF3F3A] hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition duration-300 ease-in-out shrink-0 max-[600px]:text-sm">
+                        <i class="fa-solid fa-arrow-right"></i>
                     </span>
 
                 </div>
 
+                <!-- TESTIMONIALS SLIDER BLOCK!!! -->
+                <!-- ==================================== -->
+
                 <div class="pb-15 flex items-center justify-center gap-3">
 
-                    <div class="bg-gray-500 w-7 h-0.5 rounded-sm hover:bg-gray-800"></div>
+                    <div data-index="0" class="testDot cursor-pointer bg-gray-500 w-7 h-0.5 rounded-sm hover:bg-gray-800"></div>
 
-                    <div class="bg-gray-500 w-7 h-0.5 rounded-sm hover:bg-gray-800"></div>
+                    <div data-index="1" class="testDot cursor-pointer bg-gray-500 w-7 h-0.5 rounded-sm hover:bg-gray-800"></div>
 
-                    <div class="bg-gray-500 w-7 h-0.5 rounded-sm hover:bg-gray-800"></div>
+                    <div data-index="2" class="testDot cursor-pointer bg-gray-500 w-7 h-0.5 rounded-sm hover:bg-gray-800"></div>
                     
-                    <div class="bg-gray-500 w-7 h-0.5 rounded-sm hover:bg-gray-800"></div>
+                    <div data-index="3" class="testDot cursor-pointer bg-gray-500 w-7 h-0.5 rounded-sm hover:bg-gray-800"></div>
 
-                    <div class="bg-gray-500 w-7 h-0.5 rounded-sm hover:bg-gray-800"></div>
+                    <div data-index="4" class="testDot cursor-pointer bg-gray-500 w-7 h-0.5 rounded-sm hover:bg-gray-800"></div>
 
                 </div>
+
+                <!-- TESTIMONIALS SLIDER END!!! -->
+                <!-- ========================================= -->
 
             </div>
 
@@ -578,6 +820,251 @@
     <!-- ====================== -->
 
 
+    <!-- GET CONSULTATION MODAL START!!! -->
+
+    <div id="consultationTab" class="passiveCon bg-black/80 fixed inset-0 flex items-center justify-center p-5 transition duration-500 ease-linear z-30">
+
+        <div class="bg-[rgb(255_222_209)] rounded-2xl flex flex-col items-center px-5 relative max-[950px]:max-w-[500px] max-[500px]:w-full max-h-[95vh] overflow-y-auto">
+
+            <button type="button" id="closeConsultation" class="text-[#FF3F3A] lato-700 text-3xl absolute top-2 right-5">&times;</button>
+
+            <div class="text-center py-5">
+                
+                <h1 class="lato-900 text-3xl max-[600px]:text-xl tracking-wider">Get Free Consultation!!!</h1>
+                
+                <p class="lato-400 text-neutral-500 max-[600px]:text-sm">
+                    we will help you to choose the right course
+                </p>
+                
+            </div>
+
+            <div class="flex items-center justify-center gap-10 pb-10 max-[950px]:flex-col max-[950px]:gap-5">
+
+                <img src="./imgs/section__about-img.jpg" alt="consultant" class="w-[500px] rounded-2xl max-[1100px]:w-[400px] max-[950px]:w-full max-[650px]:hidden">
+
+                <form action="#" method="get" class="flex flex-col gap-4 w-full max-[950px]:items-center">
+
+                    <div class="flex flex-col">
+
+                        <label for="name" class="flex gap-2 text-neutral-500"><i class="text-xl fa-solid fa-user"></i>Full Name</label>
+
+                        <input type="text" id="name" placeholder="You full name" required class="outline-none border-2 border-[#F75E05] rounded-md pl-2 py-1 w-80 max-[400px]:w-full mt-2">
+
+                    </div>
+
+                    <div class="flex flex-col">
+                        
+                        <label for="phone" class="flex gap-2 text-neutral-500"><i class="text-xl fa-solid fa-phone"></i>Phone Number</label>
+                        
+                        <input type="tel" id="phone" placeholder="You phone number" required class="outline-none border-2 border-[#F75E05] rounded-md pl-2 py-1 w-80 max-[400px]:w-full mt-2">
+                        
+                    </div>
+
+                    <div class="flex flex-col">
+
+                        <label for="text" class="flex items-center gap-2 text-neutral-500"><i class="text-xl fa-solid fa-message"></i>
+                            Message (optional)
+                        </label>
+                        
+                        <textarea name="text" id="text" cols="30" rows="4" class="pl-2 outline-none border-2 border-[#F75E05] rounded-md mt-2 w-80 max-[400px]:w-full"></textarea>
+
+                    </div>
+
+                    <button type="submit" class="lato-700 w-full h-12 rounded-sm bg-[#F75E05] border-2 border-[#FF3F3A] text-white hover:bg-transparent hover:text-[#F75E05] transition duration-200 ease-in-out max-[600px]:text-sm">
+                        Get consultation
+                    </button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- GET CONSULTATION MODAL END!!! -->
+    <!-- ========================================== -->
+
+
+    <!-- SIGN IN START!!! -->
+
+    <div id="signInTab" class="passiveReg bg-black/80 fixed inset-0 flex items-center justify-center transition duration-500 ease-linear z-30">
+
+        <div class="bg-white border border-[#E5E8ED] rounded-md flex flex-col items-center justify-center p-10 relative shadow-[0px_12px_10px_-6px_#1E212C14,0px_4px_4px_-4px_#1E212C0D,0px_26px_24px_-10px_#1E212C1A,0px_60px_80px_-20px_#1E212C29] max-[550px]:w-full max-h-[95vh] max-[550px]:mx-5 overflow-y-auto">
+
+            <button type="button" id="closeIn" class="text-[#FF3F3A] lato-700 text-3xl absolute top-1 right-4">&times;</button>
+
+            <div class="w-[400px] max-[550px]:w-full">
+
+                <div class="text-center">
+
+                    <h1 class="lato-700 text-gray-900 text-3xl max-[500px]:pt-15 max-[400px]:text-2xl">Sign in</h1>
+
+                    <p class="lato-400 text-gray-700 pt-5 max-[400px]:text-sm">
+                        Sign in to your account using email and password provided during registration.
+                    </p>
+
+                </div>
+
+                <form action="#" method="get" class="py-5 flex flex-col gap-5 max-[500px]:w-full">
+
+                    <div class="flex flex-col gap-2 max-[500px]:w-[250px] max-[400px]:w-[200px] max-[500px]:mx-auto">
+                        
+                        <label for="email" class="text-gray-800 lato-400 cursor-pointer max-[500px]:text-center">Email</label>
+
+                        <input type="email" placeholder="Your working email" required class="text-gray-600 lato-400 text-sm outline-none border border-neutral-400 rounded-sm py-2.5 pl-4 cursor-pointer">
+
+                    </div>
+
+                    <div class="flex flex-col gap-2 relative max-[500px]:w-[250px] max-[400px]:w-[200px] max-[500px]:mx-auto">
+                        
+                        <label for="password" class="text-gray-800 lato-400 cursor-pointer max-[500px]:text-center">Password</label>
+
+                        <input type="password" placeholder="Your password" required class="swapInput text-gray-600 lato-400 text-sm outline-none border border-neutral-400 rounded-sm py-2.5 pl-4 cursor-pointer">
+
+                        <i class="eyeBtn fa-solid fa-eye text-gray-800 absolute top-11 right-4"></i>
+
+                    </div>
+
+                    <div class="flex items-center justify-between max-[500px]:flex-col max-[500px]:justify-center max-[500px]:gap-2">
+
+                        <div class="flex items-center gap-2">
+
+                            <div id="checkIn" class="bg-[#FF3F3A] w-4 h-4 rounded-sm cursor-pointer flex items-center justify-center"><i class="transition duration-200 ease-in-out opacity-0 pointer-events-none inCheck fa-solid fa-check text-sm text-white"></i></div>
+
+                            <p class="text-gray-800 lato-400 text-sm">
+                                Keep me signed in
+                            </p>
+
+                        </div>
+
+                        <a href="#" class="openUp text-[#FF3F3A] lato-400 text-sm cursor-pointer">Forgot password?</a>
+
+                    </div>
+
+                    <button type="submit" class="lato-700 w-full h-12 rounded-sm bg-[#F75E05] border-2 border-[#FF3F3A] text-white hover:bg-transparent hover:text-[#F75E05] transition duration-200 ease-in-out max-[600px]:text-sm max-[600px]:w-full max-[600px]:h-12 max-[500px]:w-[250px] max-[400px]:w-[200px] max-[500px]:mx-auto">Sign in</button>
+
+                </form>
+
+                <p class="text-sm cursor-pointer max-[500px]:text-center">Don't have an account? <a href="#" class="openUp text-[#FF3F3A]">Sign up</a></p>
+
+                <p class="lato-400 text-gray-700 text-sm text-center mt-7">Or sign in with</p>
+
+                <div class="flex items-center justify-center gap-3 mt-4 cursor-pointer">
+
+                    <a href="#" class="text-gray-700 text-xl hover:text-[#FF3F3A] hover:-translate-y-1 hover:scale-105 transition duration-300 ease-linear"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-gray-700 text-xl hover:text-[#FF3F3A] hover:-translate-y-1 hover:scale-105 transition duration-300 ease-linear"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="text-gray-700 text-xl hover:text-[#FF3F3A] hover:-translate-y-1 hover:scale-105 transition duration-300 ease-linear"><i class="fa-brands fa-google"></i></a>
+                    <a href="#" class="text-gray-700 text-xl hover:text-[#FF3F3A] hover:-translate-y-1 hover:scale-105 transition duration-300 ease-linear"><i class="fa-brands fa-linkedin-in"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SIGN IN END!!! -->
+    <!-- ==================================== -->
+
+
+    <!-- SIGN UP START!!! -->
+
+    <div id="signUpTab" class="passiveReg bg-black/80 fixed z-30 inset-0 flex items-center justify-center transition duration-500 ease-linear">
+
+        <div class="bg-white border border-[#E5E8ED] rounded-md flex flex-col items-center justify-center p-10 relative shadow-[0px_12px_10px_-6px_#1E212C14,0px_4px_4px_-4px_#1E212C0D,0px_26px_24px_-10px_#1E212C1A,0px_60px_80px_-20px_#1E212C29] max-h-[80vh] overflow-y-auto max-[550px]:w-full max-[550px]:mx-5">
+
+            <button type="button" id="closeUp" class="text-[#FF3F3A] lato-700 text-3xl absolute top-2 right-4">&times;</button>
+
+            <div class="w-[400px] max-[550px]:w-full">
+
+                <div class="text-center pt-70">
+
+                    <h1 class="lato-700 text-gray-900 text-3xl max-[500px]:text-2xl">Sign up</h1>
+
+                    <p class="lato-400 text-gray-700 pt-5 max-[500px]:text-sm">
+                        Registration takes less than a minute but gives you full control over your studying.
+                    </p>
+
+                </div>
+
+                <form action="#" method="get" class="py-5 flex flex-col gap-5">
+
+                    <div class="flex flex-col gap-2 max-[500px]:w-[200px] max-[500px]:mx-auto">
+                        
+                        <label for="text" class="text-gray-800 lato-400 cursor-pointer max-[500px]:text-center">Full Name</label>
+
+                        <input type="text" placeholder="Your full name" required class="text-gray-600 lato-400 text-sm outline-none border border-neutral-400 rounded-sm py-2.5 pl-4 cursor-pointer">
+
+                    </div>
+
+                    <div class="flex flex-col gap-2 max-[500px]:w-[200px] max-[500px]:mx-auto">
+                        
+                        <label for="email" class="text-gray-800 lato-400 cursor-pointer max-[500px]:text-center">Email</label>
+
+                        <input type="email" placeholder="Your working email" required class="text-gray-600 lato-400 text-sm outline-none border border-neutral-400 rounded-sm py-2.5 pl-4 cursor-pointer">
+
+                    </div>
+
+                    <div class="flex flex-col gap-2 relative max-[500px]:w-[200px] max-[500px]:mx-auto">
+                        
+                        <label for="password" class="text-gray-800 lato-400 cursor-pointer max-[500px]:text-center">Password</label>
+
+                        <input type="password" placeholder="Your password" required class="text-gray-600 lato-400 text-sm outline-none border border-neutral-400 rounded-sm py-2.5 pl-4 cursor-pointer">
+
+                        <i class="eyeBtn fa-solid fa-eye text-gray-800 absolute top-11 right-4"></i>
+
+                    </div>
+
+                    <div class="flex flex-col gap-2 relative max-[500px]:w-[200px] max-[500px]:mx-auto">
+                        
+                        <label for="password" class="text-gray-800 lato-400 cursor-pointer max-[500px]:text-center">Confirm Password</label>
+
+                        <input type="password" placeholder="Your password" required class="text-gray-600 lato-400 text-sm outline-none border border-neutral-400 rounded-sm py-2.5 pl-4 cursor-pointer">
+
+                        <i class="eyeBtn fa-solid fa-eye text-gray-800 absolute top-11 right-4"></i>
+
+                    </div>
+
+                    <div class="flex items-center justify-between max-[500px]:justify-center">
+
+                        <div class="flex items-center gap-2">
+
+                            <div id="checkUp" class="bg-[#FF3F3A] w-4 h-4 rounded-sm cursor-pointer flex items-center justify-center"><i class="transition duration-200 ease-in-out opacity-0 pointer-events-none upCheck fa-solid fa-check text-sm text-white"></i></div>
+
+                            <p class="text-gray-800 lato-400 text-sm">
+                                Remember me
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="lato-700 w-full h-12 rounded-sm bg-[#F75E05] border-2 border-[#FF3F3A] text-white hover:bg-transparent hover:text-[#F75E05] transition duration-200 ease-in-out max-[600px]:text-sm max-[600px]:h-12 max-[500px]:w-[200px] max-[500px]:mx-auto">Sign up</button>
+
+                </form>
+
+                <p class="openIn text-sm cursor-pointer max-[500px]:text-center">Already have an account? <a href="#" class="text-[#FF3F3A]">Sign in</a></p>
+
+                <p class="lato-400 text-gray-700 text-sm text-center mt-7">Or sign in with</p>
+
+                <div class="flex items-center justify-center gap-3 mt-4 cursor-pointer">
+
+                    <a href="#" class="text-gray-700 text-xl hover:text-[#FF3F3A] hover:-translate-y-1 hover:scale-105 transition duration-300 ease-linear"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-gray-700 text-xl hover:text-[#FF3F3A] hover:-translate-y-1 hover:scale-105 transition duration-300 ease-linear"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="text-gray-700 text-xl hover:text-[#FF3F3A] hover:-translate-y-1 hover:scale-105 transition duration-300 ease-linear"><i class="fa-brands fa-google"></i></a>
+                    <a href="#" class="text-gray-700 text-xl hover:text-[#FF3F3A] hover:-translate-y-1 hover:scale-105 transition duration-300 ease-linear"><i class="fa-brands fa-linkedin-in"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SIGN UP END!!! -->
+    <!-- ==================================== -->
+
+
     <!-- FOOTER START!!! -->
 
     <footer class="bg-gray-900 py-15">
@@ -635,7 +1122,7 @@
 
                         <li><a href="#" class="lato-700 text-sm text-white uppercase tracking-widest">CONTACT US</a></li>
 
-                        <li><a href="#" class="lato-400 text-[13px] text-neutral-400 flex items-center gap-2"><i class="fa-light fa-mobile"></i>(405) 555-0128</a></li>
+                        <li><a href="#" class="lato-400 text-[13px] text-neutral-400 flex items-center gap-2"><i class="fa-solid fa-mobile"></i>(405) 555-0128</a></li>
 
                         <li><a href="#" class="lato-400 text-[13px] text-neutral-400 flex items-center gap-2"><i class="fa-regular fa-envelope"></i>hello@createx.com</a></li>
 
@@ -672,5 +1159,8 @@
     <!-- FOOTER END!!! -->
     <!-- =========================== -->
 
+
+    <!-- MAIN JS!!! -->
+    <script type="module" src="./src/js/main.js"></script>
 </body>
 </html>
